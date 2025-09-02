@@ -1,0 +1,14 @@
+# Definimos una clase
+class HolaMundo:
+    def __init__(self, mensaje):
+        self.mensaje = mensaje  # atributo de la clase
+
+    def mostrar(self):
+        print(self.mensaje)  # método de la clase
+
+
+# Creamos un objeto (instancia de la clase)
+programa = HolaMundo("Hola Mundo")
+
+# Usamos el método para mostrar el mensaje
+programa.mostrar()
